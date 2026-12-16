@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://judehart90.github.io/city-scaffolding-scotland/sitemap.xml
